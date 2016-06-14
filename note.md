@@ -1,9 +1,11 @@
-int fseek(FILE *stream,long offset,int whence);
+###操作读写位置的函数
+*** 
+1.int fseek(FILE *stream,long offset,int whence);
 > whence: 
 *        SEEK_SET
 *        SEEK_CUR
 *        SEEK_END
 
-long ftell(FILE *stream);
+2.long ftell(FILE *stream);
 
-void rewind(FILE *stream);
+3.void rewind(FILE *stream);
