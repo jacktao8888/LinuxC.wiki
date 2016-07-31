@@ -22,8 +22,14 @@
 
 ##技能  
 * [x] Python
+
+ > df dfd
 * [x] C语言
+
+ > dflejw
 * [x] CET-6
+
+ > 
 
 
 
