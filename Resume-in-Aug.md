@@ -9,7 +9,7 @@
 
 &nbsp; &nbsp; 学历：本科  &nbsp; &nbsp; 毕业学校：安徽理工大学  &nbsp; &nbsp; 毕业时间：2014-6
 
-&nbsp; &nbsp; 联系电话：18521419264 &nbsp; &nbsp; 邮箱：1187259952@qq.com
+&nbsp; &nbsp; 邮箱：1187259952@qq.com
 
 * **自我评价**<br>
 
