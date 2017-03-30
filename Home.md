@@ -8,4 +8,4 @@
 
 ##I would like to write a resume using it……
 
-![](http://fantangweb.com/images/1.jpg)
+![](http://www.fantangweb.com/images/1.jpg)
