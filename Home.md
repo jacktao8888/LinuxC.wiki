@@ -9,3 +9,5 @@
 ##I would like to write a resume using it……
 
 ![](http://www.fantangweb.com/images/1.jpg)
+
+![](http://localhost/images/1.jpg)
