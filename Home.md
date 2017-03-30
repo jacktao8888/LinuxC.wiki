@@ -8,6 +8,8 @@
 
 ![](http://h9.86.cc/walls/20150923/mid_fe467ef0f219581.jpg)
 
+![](http://img2.cache.netease.com/photo/0001/2017-03-30/CGQ3G6QM00AP0001.jpg)
+
 ##I would like to write a resume using it……
 
 ![](http://www.fantangweb.com/images/1.jpg)
