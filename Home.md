@@ -7,3 +7,5 @@
 ![](http://img1.ali213.net/picfile/News/2014/12/25/584_2014122531306228.jpg)
 
 ##I would like to write a resume using it……
+
+![](http://fantangweb.com/images/1.jpg)
