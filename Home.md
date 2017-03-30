@@ -10,4 +10,4 @@
 
 ![](http://www.fantangweb.com/images/1.jpg)
 
-![](http://localhost/images/1.jpg)
+[local jpg](http://localhost/images/1.jpg)
